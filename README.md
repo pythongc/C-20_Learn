@@ -23,24 +23,24 @@
 
 ## 核心 16 周路线
 
-| 周次 | 主题 | 教程 | 配套练习 |
-|---|---|---|---|
-| 1 | 工具链、编译模型、第一个程序 | [01](docs/01_getting_started.md) | Lab 01 |
-| 2 | 类型、表达式、字符串与输入输出 | [02](docs/02_types_and_io.md) | Lab 02 |
-| 3 | 控制流、函数、调试 | [03](docs/03_control_flow_and_functions.md) | Lab 03 |
-| 4 | 作用域、对象生命周期、引用和指针 | [04](docs/04_lifetime_references_pointers.md) | Lab 04 |
-| 5 | 类、不变量、RAII | [05](docs/05_classes_and_raii.md) | Lab 05 |
-| 6 | 继承、多态与组合的取舍 | [06](docs/06_inheritance_polymorphism.md) | Lab 06 |
-| 7 | STL 容器、迭代器、算法、lambda | [07](docs/07_stl_and_algorithms.md) | Lab 07 |
-| 8 | 模板、类型推导与泛型设计 | [08](docs/08_templates_and_deduction.md) | Lab 08 |
-| 9 | 值类别、移动语义、完美转发 | [09](docs/09_move_semantics.md) | Lab 09 |
-| 10 | 异常安全、智能指针、错误建模 | [10](docs/10_errors_and_ownership.md) | Lab 10 |
-| 11 | Concepts、Ranges、`<format>`、`<span>` 等 C++20 特性 | [11](docs/11_cpp20_features.md) | Lab 11 |
-| 12 | 线程、`jthread`、原子操作、停止令牌 | [12](docs/12_concurrency.md) | Lab 12 |
-| 13 | CMake、测试、检查工具、性能方法 | [13](docs/13_engineering.md) | Lab 13 |
-| 14 | 模块与协程：原理、现状、选型 | [14](docs/14_modules_and_coroutines.md) | Lab 14 |
-| 15 | 综合项目的架构与迭代 | [15](docs/15_capstone_guide.md) | Capstone 第 1、2 阶段 |
-| 16 | 项目验收、性能复盘、掌握度评估 | [16](docs/16_mastery_checklist.md) | Capstone 第 3、4 阶段 |
+| 周次 | 主题 | 教程 | 配套练习 | 建议 |
+| :---: | :--- | :---: | :--- | :--- |
+| 1 | 工具链、编译模型、第一个程序 | [01](docs/01_getting_started.md) | Lab 01 | 🟢 必学，环境与编译模型是基础 |
+| 2 | 类型、表达式、字符串与输入输出 | [02](docs/02_types_and_io.md) | Lab 02 | 🟢 必学 |
+| 3 | 控制流、函数、调试 | [03](docs/03_control_flow_and_functions.md) | Lab 03 | 🟢 必学 |
+| 4 | 作用域、对象生命周期、引用和指针 | [04](docs/04_lifetime_references_pointers.md) | Lab 04 | 🟢 **核心**，单片机与算法都依赖 |
+| 5 | 类、不变量、RAII | [05](docs/05_classes_and_raii.md) | Lab 05 | 🟢 **核心**，资源管理基本功 |
+| 6 | 继承、多态与组合的取舍 | [06](docs/06_inheritance_polymorphism.md) | Lab 06 | ⚪ 略读，单片机少用多态 |
+| 7 | STL 容器、迭代器、算法、lambda | [07](docs/07_stl_and_algorithms.md) | Lab 07 | 🟢 **核心**，算法题主力工具 |
+| 8 | 模板、类型推导与泛型设计 | [08](docs/08_templates_and_deduction.md) | Lab 08 | 🟢 必学，理解 STL 的前提 |
+| 9 | 值类别、移动语义、完美转发 | [09](docs/09_move_semantics.md) | Lab 09 | 🟢 必学，避免不必要拷贝 |
+| 10 | 异常安全、智能指针、错误建模 | [10](docs/10_errors_and_ownership.md) | Lab 10 | 🟡 按需，单片机常禁用异常，**错误建模**思路值得看 |
+| 11 | Concepts、Ranges、`<format>`、`<span>` 等 C++20 特性 | [11](docs/11_cpp20_features.md) | Lab 11 | 🟢 **核心**，Ranges 对算法代码提升明显 |
+| 12 | 线程、`jthread`、原子操作、停止令牌 | [12](docs/12_concurrency.md) | Lab 12 | 🟡 按需，涉及 RTOS 或多任务时学 |
+| 13 | CMake、测试、检查工具、性能方法 | [13](docs/13_engineering.md) | Lab 13 | 🟡 按需，学 CMake 基础和警告级别即可 |
+| 14 | 模块与协程的原理、现状、选型 | [14](docs/14_modules_and_coroutines.md) | Lab 14 | ⚪ 暂缓，单片机上支持不成熟 |
+| 15 | 综合项目的架构与迭代 | [15](docs/15_capstone_guide.md) | Capstone 第 1、2 阶段 | ⚪ 可替换为算法或单片机小项目 |
+| 16 | 项目验收、性能复盘、掌握度评估 | [16](docs/16_mastery_checklist.md) | Capstone 第 3、4 阶段 | ⚪ 延续第 15 周选定的项目 |
 
 ## 进阶附录
 
